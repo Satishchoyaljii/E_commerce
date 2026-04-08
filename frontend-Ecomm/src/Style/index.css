@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@theme{
+      --color-primary: #008ECC;
+      --color-bg:#F3F9FB;
+      --color-text_color:#666666;
+}
+
+@layer base {
+  .dark-mode_800 {
+    @apply bg-gray-800 text-white;
+  }
+  
+}
